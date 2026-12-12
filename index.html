@@ -343,7 +343,7 @@ ar:{title:"قائمة تدقيق الأمن السيبراني للجامعة",s
 
 /* ---------- state ---------- */
 const KEY="binf711-uni-audit-v2";
-let S={lang:"en",status:{},acts:{},notes:{},members:["Member 1","Member 2","Member 3","Member 4"],showDone:false,view:"domain",tab:"check"};
+let S={lang:"en",status:{},acts:{},notes:{},members:["Judy","Kareem","Jana","Lojayna"],showDone:false,view:"domain",tab:"check"};
 try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)S=Object.assign(S,s);}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const F={member:"",domain:"",risk:"",rank:"",status:"",q:""};
